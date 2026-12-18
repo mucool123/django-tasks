@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "title": "Task 1",
+        "description": "Go to the store and buy groceries",
+        "completed": false
+    },
+    {
+        "id": 2,
+        "title": "Task 2",
+        "description": "Wash the dishes",
+        "completed": false
+    },
+    {
+        "id": 3,
+        "title": "Task 3",
+        "description": "Do the laundry",
+        "completed": false
+    },
+    {
+        "title": "Finish lunch",
+        "description": "make high protein lunch",
+        "completed": "False",
+        "id": 4
+    }
+]
