@@ -1,9 +1,9 @@
 [
     {
         "id": 1,
-        "title": "Task 1",
-        "description": "Go to the store and buy groceries",
-        "completed": false
+        "title": "Updated Title",
+        "description": "Updated description",
+        "completed": true
     },
     {
         "id": 2,
@@ -22,5 +22,11 @@
         "description": "make high protein lunch",
         "completed": "False",
         "id": 4
+    },
+    {
+        "id": 5,
+        "title": "New Task",
+        "description": "Task description",
+        "completed": false
     }
 ]
